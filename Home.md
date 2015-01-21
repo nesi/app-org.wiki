@@ -5,10 +5,10 @@ App-Org is a framework to manage, document and test applications installed on an
 ## Links
 
  - [*app-org* script usage](App Org script usage)
- - *app-org* source code
+ - [*app-org* source](https://github.com/nesi/app-org)
  - [creating a template](Creating a template)
- - example application repo
- - example generated documentation page(s)
+ - Example: [NeSI application repo](https://github.com/nesi/applications)
+ - Example: [NeSI generated documentation page(s)](https://github.com/nesi/applications/wiki)
 
 ## Description
 

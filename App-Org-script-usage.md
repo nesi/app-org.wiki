@@ -1,8 +1,13 @@
 The app-org script contains functionality to manage an application repository structure, as well as createing summary and application specific documentation pages from templates.
 
-For install instructions, check out [app-org on github](https://github.com/makkus/app-org).
 
-Basic usage help:
+# Install
+
+    git clone https://github.com/nesi/app-org.git
+    cd app-org
+    pip install –editable .p
+
+# Basic usage help:
 
     app-org --help
 
@@ -14,7 +19,7 @@ Everything this script does relies on the knowledge of where the application rep
 
 The parameter to specify is:
 
-    app-org --app-repo /home/markus/applications/ [command] ....
+    app-org --app-repo [app-repo-path] [command] ....
 
 # Documentation generation
 
@@ -26,23 +31,23 @@ The parameter to specify is:
 
 Useful for developing your template, or to preview the output when you write application documentation.
 
-    app-org --app-repo [path to app repo] create-doc --template [path to template file] --app R
+    app-org --app-repo example-app-repo/ create-doc --template example-app-repo/app.md.vm --app R
 
 ### Generate documentation for all applications, output to directory
 
-    app-org --app-repo [path to app repo] create-doc --output-dir /tmp/apps
+    app-org --app-repo example-app-repo/ create-doc --template example-app-repo/app.md.vm --output-dir /tmp/apps
 
 ## **create-summary**: summary page generation
 
-   app-org create-summary --help
+    app-org create-summary --help
 
 ### Generate summary page, output to stdout
 
-   app-org --app-repo [path to app repo] create-summary --template [path to summary template file]
+    app-org --app-repo example-app-repo create-summary --template example-app-repo/Home.md.vm
 
 ### Generate summary page, output to file
 
-   app-org --app-repo [path to app repo] create-summary --template [path to summary template file] --output-file /tmp/Home.md
+    app-org --app-repo example-app-repo/ create-summary --template example-app-repo/Home.md.vm --output-file /tmp/Home.md
 
 ## Generate summary and application documentation pages in one go
 
@@ -54,4 +59,4 @@ The summary pages that will be created will be named the same as the template th
 
 ### Generate summary, using app.md.vm template for application generation
 
-    app-org --app-repo [path to app repo] create-all --template-dir [path to template dir] --output-dir /tmp/apps
+    app-org --app-repo example-app-repo/ create-all --template-dir example-app-repo --output-dir /tmp/apps
